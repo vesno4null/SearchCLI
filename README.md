@@ -1,0 +1,2 @@
+# SearchCLI
+CLI for Anything
